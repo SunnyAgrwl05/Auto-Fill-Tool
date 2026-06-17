@@ -57,7 +57,7 @@ export const ResumeDropzone = ({
     }
     setIsHoveredOnDropzone(false);
   };
-  // code issue by sunny
+  // code issue by sunny kumar
   const onInputChange = async (event: React.ChangeEvent<HTMLInputElement>) => {
     const files = event.target.files;
     if (!files) return;
